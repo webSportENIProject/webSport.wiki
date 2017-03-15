@@ -1,1 +1,1 @@
-[developpez.com Envoie mail C#](http://webman.developpez.com/articles/aspnet/email/csharp/)
+[http://stackoverflow.com/questions/4677258/send-email-using-system-net-mail-through-gmail](http://stackoverflow.com/questions/4677258/send-email-using-system-net-mail-through-gmail)
