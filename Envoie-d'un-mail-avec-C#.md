@@ -1,0 +1,1 @@
+[developpez.com Envoie mail C#](http://webman.developpez.com/articles/aspnet/email/csharp/)
