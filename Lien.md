@@ -1,0 +1,1 @@
+[http://jasonwatmore.com/post/2015/10/30/aspnet-mvc-pagination-example-with-logic-like-google](http://jasonwatmore.com/post/2015/10/30/aspnet-mvc-pagination-example-with-logic-like-google)
